@@ -1,0 +1,29 @@
+{
+  "name": "jobbot-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Autonomous Job Application Agent — Resume analysis powered by Google Gemini",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-fetch": "^2.6.7",
+    "groq-sdk": "^0.37.0",
+    "mammoth": "^1.8.0",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1"
+  },
+  "keywords": [
+    "resume",
+    "job",
+    "ai",
+    "gemini"
+  ],
+  "license": "MIT"
+}
